@@ -1,0 +1,11 @@
+
+.fixed-menu a:hover svg path{
+    stroke: #fff !important;
+}
+.recent-work-item img{
+    box-shadow: 0px 54px 54px 0px rgba(0, 0, 0, 0.1);
+
+    box-shadow: 0px 14px 14px 0px rgba(0, 0, 0, 0.08);
+
+
+}
